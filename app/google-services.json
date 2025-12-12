@@ -1,0 +1,38 @@
+{
+  "project_info": {
+    "project_number": "240441436346",
+    "project_id": "teamconnect---app",
+    "storage_bucket": "teamconnect---app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:240441436346:android:76e510edb09cfc328ffa83",
+        "android_client_info": {
+          "package_name": "com.yourname.teamconnect"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "240441436346-android.apps.googleusercontent.com",
+          "client_type": 3,
+          "android_info": {
+            "package_name": "com.yourname.teamconnect",
+            "certificate_hash": "726E5C0743510CA6334242EF77232236B09D4827"
+          }
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyR_iiIn2YKDIGTZWXttJ6iO3M440xEfQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
